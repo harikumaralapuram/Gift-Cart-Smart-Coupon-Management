@@ -1,0 +1,21 @@
+GIFT CART - SMART COUPON MANAGEMENT
+
+Example:
+Enter your choice: 2
+Enter product ID: P101
+Enter quantity: 2
+Product added to cart successfully.
+
+Enter your choice: 5
+Enter coupon code: GIFT10
+Coupon applied! You saved Rs. 159.80.
+
+Enter your choice: 6
+Subtotal: Rs. 1598.00
+Coupon: GIFT10
+Discount: Rs. 159.80
+Total: Rs. 1438.20
+Order placed successfully!
+Amount paid: Rs. 1438.20
+
+This is illustrative sample output. Capture screenshots from an actual run.
